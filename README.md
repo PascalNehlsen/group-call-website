@@ -1,5 +1,7 @@
 # LiveCalls HTML/CSS Lernprojekt
 
+GitHub Pages Link: https://pascalnehlsen.github.io/group-call-website/
+
 ## Projektziel
 
 Dieses Projekt dient **ausschließlich zu Lernzwecken**. Das Ziel ist nicht, eine perfekte Website zu bauen, sondern praktische Erfahrung zu sammeln in:
@@ -109,7 +111,7 @@ git push feature/12-navigation-styling
 ```
 
 - Gehe zum GitHub Repo
-- Klicke `Pull Request` -> `New pull request` 
+- Klicke `Pull Request` -> `New pull request`
 - Nehme als Base (links) den Branch `main` aus. Rechts deine erstellte und aktualisierte Feature Branch.
 - Fülle die PR-Vorlage aus:
   - **Titel**: Klare Beschreibung der Änderung
@@ -168,16 +170,16 @@ git push <branch-name>
 
 ## Häufige Fragen
 
-**Q: Ich habe einen Merge-Konflikt. Was nun?**  
+**Q: Ich habe einen Merge-Konflikt. Was nun?**
 A: Melde dich im Issue oder frage einen Maintainer um Hilfe.
 
-**Q: Darf ich mehrere Issues gleichzeitig bearbeiten?**  
+**Q: Darf ich mehrere Issues gleichzeitig bearbeiten?**
 A: Für den Anfang: Nein. Eins nach dem anderen. Später nach Absprache möglich.
 
-**Q: Wie lange darf ich ein Issue behalten?**  
+**Q: Wie lange darf ich ein Issue behalten?**
 A: Maximal 7 Tage. Falls du mehr Zeit brauchst, kommuniziere das im Issue.
 
-**Q: Darf ich selbst Issues erstellen?**  
+**Q: Darf ich selbst Issues erstellen?**
 A: Ja! Nutze dafür die Issue-Templates und beschreibe klar, was gemacht werden soll.
 
 ## 🔗 Wichtige Links
